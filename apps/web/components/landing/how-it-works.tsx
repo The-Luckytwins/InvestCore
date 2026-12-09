@@ -6,32 +6,32 @@ const steps = [
   {
     step: 1,
     icon: Search,
-    title: 'Check Eligibility',
-    description: 'Enter your nationality and destination country. We instantly tell you what visa you need and estimated costs.',
+    title: 'Define Your Goals',
+    description: 'Start by understanding what you are working toward, your time horizon, and how much uncertainty you can accept.',
     color: 'bg-brand-soft text-brand',
     border: 'border-brand-soft',
   },
   {
     step: 2,
     icon: FileText,
-    title: 'Fill Application',
-    description: 'Complete our smart form with auto-save. Upload documents with drag-and-drop. Takes under 10 minutes.',
+    title: 'Learn the Fundamentals',
+    description: 'Explore asset classes, diversification, compounding, fees, and the basics behind investment research.',
     color: 'bg-brand-soft text-brand',
     border: 'border-brand-soft',
   },
   {
     step: 3,
     icon: CreditCard,
-    title: 'Pay Securely',
-    description: 'Pay government fees and our service fee in one go. We accept cards, PayPal, and 30+ payment methods.',
+    title: 'Research with Care',
+    description: 'Compare information, consider the risks, and avoid decisions based only on headlines or past performance.',
     color: 'bg-success/10 text-success',
     border: 'border-success/25',
   },
   {
     step: 4,
     icon: Plane,
-    title: 'Receive Your Visa',
-    description: 'Track your application in real-time. Get email & SMS updates. Your approved visa is delivered digitally.',
+    title: 'Review Your Approach',
+    description: 'Revisit your goals, learn from new information, and remember that investing always involves risk.',
     color: 'bg-coral/15 text-coral',
     border: 'border-coral/30',
   },
@@ -48,9 +48,9 @@ export function HowItWorks() {
           className="text-center mb-16"
         >
           <span className="text-sm font-semibold text-brand uppercase tracking-wider">Simple Process</span>
-          <h2 className="mt-2 text-4xl font-bold text-foreground">How VisaFlow Works</h2>
+          <h2 className="mt-2 text-4xl font-bold text-foreground">How InvestCore Works</h2>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-            From eligibility check to visa approval in as little as 24 hours.
+            A simple learning path from the basics to more informed, risk-aware decisions.
           </p>
         </motion.div>
 
