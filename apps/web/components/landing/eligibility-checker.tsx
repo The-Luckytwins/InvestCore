@@ -14,26 +14,16 @@ import Link from "next/link";
 
 // Common countries for the demo
 const countries = [
-  { code: "US", name: "United States", flag: "🇺🇸" },
-  { code: "GB", name: "United Kingdom", flag: "🇬🇧" },
-  { code: "CA", name: "Canada", flag: "🇨🇦" },
-  { code: "AU", name: "Australia", flag: "🇦🇺" },
-  { code: "FR", name: "France", flag: "🇫🇷" },
-  { code: "DE", name: "Germany", flag: "🇩🇪" },
-  { code: "JP", name: "Japan", flag: "🇯🇵" },
-  { code: "CN", name: "China", flag: "🇨🇳" },
-  { code: "IN", name: "India", flag: "🇮🇳" },
-  { code: "BR", name: "Brazil", flag: "🇧🇷" },
-  { code: "NG", name: "Nigeria", flag: "🇳🇬" },
-  { code: "GH", name: "Ghana", flag: "🇬🇭" },
-  { code: "ZA", name: "South Africa", flag: "🇿🇦" },
-  { code: "EG", name: "Egypt", flag: "🇪🇬" },
-  { code: "MX", name: "Mexico", flag: "🇲🇽" },
-  { code: "AE", name: "UAE", flag: "🇦🇪" },
-  { code: "SG", name: "Singapore", flag: "🇸🇬" },
-  { code: "TH", name: "Thailand", flag: "🇹🇭" },
-  { code: "KE", name: "Kenya", flag: "🇰🇪" },
-  { code: "ET", name: "Ethiopia", flag: "🇪🇹" },
+  { code: "ST", name: "Stocks", flag: "📈" },
+  { code: "BD", name: "Bonds", flag: "🏛️" },
+  { code: "ET", name: "Exchange-traded funds", flag: "📊" },
+  { code: "MF", name: "Mutual funds", flag: "🧺" },
+  { code: "RE", name: "Real estate", flag: "🏠" },
+  { code: "CS", name: "Cash and equivalents", flag: "💵" },
+  { code: "CM", name: "Commodities", flag: "🪙" },
+  { code: "IN", name: "Index investing", flag: "📉" },
+  { code: "DI", name: "Diversification", flag: "🧩" },
+  { code: "RI", name: "Retirement planning", flag: "🌱" },
 ];
 
 export function EligibilityChecker() {
@@ -61,11 +51,10 @@ export function EligibilityChecker() {
           className="text-center mb-12"
         >
           <h2 className="text-4xl font-bold text-foreground mb-4">
-            Check Your Visa Eligibility
+            Explore Investment Topics
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Instantly find out what visa you need and start your application in
-            under 5 minutes.
+            Choose two topics to explore and start with clear, beginner-friendly educational resources.
           </p>
         </motion.div>
 
@@ -80,11 +69,11 @@ export function EligibilityChecker() {
             <div className="grid sm:grid-cols-2 gap-4 mb-6">
               <div>
                 <label className="block text-sm font-medium text-foreground/80 mb-1.5">
-                  I am from
+                  I want to explore
                 </label>
                 <Select value={nationality} onValueChange={setNationality}>
                   <SelectTrigger className="h-12 text-base">
-                    <SelectValue placeholder="Select nationality..." />
+                    <SelectValue placeholder="Select an investment topic..." />
                   </SelectTrigger>
                   <SelectContent>
                     {countries.map((c) => (
@@ -98,11 +87,11 @@ export function EligibilityChecker() {
 
               <div>
                 <label className="block text-sm font-medium text-foreground/80 mb-1.5">
-                  I want to visit
+                  Compare it with
                 </label>
                 <Select value={destination} onValueChange={setDestination}>
                   <SelectTrigger className="h-12 text-base">
-                    <SelectValue placeholder="Select destination..." />
+                    <SelectValue placeholder="Select another topic..." />
                   </SelectTrigger>
                   <SelectContent>
                     {countries
@@ -125,7 +114,7 @@ export function EligibilityChecker() {
               onClick={handleCheck}
             >
               <Search className="h-4 w-4" />
-              Check Eligibility & Apply
+              Explore These Topics
               <ArrowRight className="h-4 w-4" />
             </Button>
 
@@ -135,19 +124,16 @@ export function EligibilityChecker() {
                   <CheckCircle2 className="mt-0.5 h-5 w-5 text-success" />
                   <div>
                     <h3 className="font-semibold text-foreground">
-                      Eligibility preview ready
+                      Your learning path is ready
                     </h3>
                     <p className="mt-1 text-sm text-muted-foreground">
-                      {fromCountry?.name} passport holders can review available
-                      VisaFlow options for {toCountry?.name}. Create or use your
-                      account only when you are ready to save and submit an
-                      application.
+                      Explore InvestCore learning resources covering {fromCountry?.name} and {toCountry?.name}. This is general education, not a personal investment recommendation.
                     </p>
                     <Button asChild variant="brand" size="sm" className="mt-4">
                       <Link
                         href={`/explorer?from=${result.from}&to=${result.to}`}
                       >
-                        Explore visa options
+                        Explore learning resources
                       </Link>
                     </Button>
                   </div>
@@ -163,11 +149,11 @@ export function EligibilityChecker() {
                   color: "text-success",
                   label: "Instant results",
                 },
-                { icon: Info, color: "text-coral", label: "All visa types" },
+                { icon: Info, color: "text-coral", label: "Core concepts" },
                 {
                   icon: CheckCircle2,
                   color: "text-success",
-                  label: "No signup needed to check",
+                  label: "Learn at your own pace",
                 },
               ].map(({ icon: Icon, color, label }) => (
                 <div
