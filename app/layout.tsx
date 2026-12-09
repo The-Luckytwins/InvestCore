@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'VisaFlow — Your Visa. Simplified.',
+    title: 'InvestCore — Your Visa. Simplified.',
     description: 'Understand markets, explore investment concepts, and make more informed financial decisions.',
   },
   robots: { index: true, follow: true },

@@ -91,7 +91,7 @@ function AdminSidebar({
               <Shield className="w-4 h-4 text-white" />
             </div>
             <div>
-              <span className="font-bold text-white text-sm">VisaFlow</span>
+              <span className="font-bold text-white text-sm">InvestCore</span>
               <span className="text-xs text-muted-foreground/70 ml-1">
                 Admin
               </span>

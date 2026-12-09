@@ -14,8 +14,8 @@ export default function ApiDocsPage() {
   return (
     <PublicPageShell
       eyebrow="Developers"
-      title="VisaFlow API documentation"
-      description="A professional overview of the REST endpoints used by the VisaFlow web app. Use the versioned API paths for secure integrations, internal tooling, and partner workflows."
+      title="InvestCore API documentation"
+      description="A professional overview of the REST endpoints used by the InvestCore web app. Use the versioned API paths for secure integrations, internal tooling, and partner workflows."
     >
       <div className="grid gap-5 lg:grid-cols-3">
         {[

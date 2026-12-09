@@ -6,12 +6,12 @@ export default function Page() {
       eyebrow={"Track application"}
       title={"Track your visa application"}
       description={
-        "Use your VisaFlow dashboard and reference number to monitor review progress, required actions, and final decisions."
+        "Use your InvestCore dashboard and reference number to monitor review progress, required actions, and final decisions."
       }
       sections={[
         {
           title: "Reference numbers",
-          body: "Every application receives a VisaFlow reference for support and status lookup.",
+          body: "Every application receives a InvestCore reference for support and status lookup.",
         },
         {
           title: "Status updates",

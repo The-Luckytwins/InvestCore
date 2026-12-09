@@ -6,7 +6,7 @@ export default function Page() {
       eyebrow={"Terms"}
       title={"Terms of Service"}
       description={
-        "These terms explain responsible use of VisaFlow, account obligations, payment expectations, and service limitations."
+        "These terms explain responsible use of InvestCore, account obligations, payment expectations, and service limitations."
       }
       sections={[
         {
@@ -15,7 +15,7 @@ export default function Page() {
         },
         {
           title: "No government guarantee",
-          body: "VisaFlow helps prepare and route applications but does not guarantee approval by any authority.",
+          body: "InvestCore helps prepare and route applications but does not guarantee approval by any authority.",
         },
         {
           title: "Payments and fees",

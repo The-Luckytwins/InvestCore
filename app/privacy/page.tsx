@@ -6,7 +6,7 @@ export default function Page() {
       eyebrow={"Privacy policy"}
       title={"Privacy Policy"}
       description={
-        "VisaFlow protects personal information used for eligibility checks, account services, visa applications, support, and payment coordination."
+        "InvestCore protects personal information used for eligibility checks, account services, visa applications, support, and payment coordination."
       }
       sections={[
         {

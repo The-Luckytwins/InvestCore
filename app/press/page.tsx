@@ -4,14 +4,14 @@ export default function Page() {
   return (
     <InfoPage
       eyebrow={"Press"}
-      title={"VisaFlow press room"}
+      title={"InvestCore press room"}
       description={
         "Company information, media resources, and contact guidance for journalists and partners covering travel technology."
       }
       sections={[
         {
-          title: "About VisaFlow",
-          body: "VisaFlow is a digital visa workflow platform focused on clarity, speed, and applicant confidence.",
+          title: "About InvestCore",
+          body: "InvestCore is a digital visa workflow platform focused on clarity, speed, and applicant confidence.",
         },
         {
           title: "Media inquiries",
@@ -19,11 +19,11 @@ export default function Page() {
         },
         {
           title: "Brand assets",
-          body: "Use official VisaFlow names and screenshots only in accurate context.",
+          body: "Use official InvestCore names and screenshots only in accurate context.",
         },
         {
           title: "Company updates",
-          body: "Major product and policy updates are published through official VisaFlow channels.",
+          body: "Major product and policy updates are published through official InvestCore channels.",
         },
       ]}
     />

@@ -14,7 +14,7 @@ export default function StatusPage() {
   return (
     <PublicPageShell
       eyebrow="System Status"
-      title="VisaFlow systems are operational."
+      title="InvestCore systems are operational."
       description="A quick status overview for application, payment, document, notification, and AI services."
     >
       <ContentCard>

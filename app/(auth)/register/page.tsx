@@ -80,7 +80,7 @@ function RegisterForm() {
           } else {
             router.push("/dashboard");
           }
-          return "Account created! Welcome to VisaFlow.";
+          return "Account created! Welcome to InvestCore.";
         },
         error: (err: any) => {
           // Inspect the error to see if the email is taken

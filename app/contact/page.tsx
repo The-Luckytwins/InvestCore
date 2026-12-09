@@ -18,7 +18,7 @@ export default function ContactPage() {
   return (
     <PublicPageShell
       eyebrow="Contact"
-      title="Talk to VisaFlow."
+      title="Talk to InvestCore."
       description="Reach our support, partnerships, or press teams. For application-specific help, use dashboard support so your request stays connected to your case."
     >
       <div className="grid gap-6 lg:grid-cols-[1fr_380px]">
@@ -34,8 +34,8 @@ export default function ContactPage() {
         </ContentCard>
         <FeatureGrid
           items={[
-            { title: 'Support', body: 'support@visaflow.com', meta: 'Applicants' },
-            { title: 'Press', body: 'press@visaflow.com', meta: 'Media' },
+            { title: 'Support', body: 'Contact us through the form below', meta: 'Applicants' },
+            { title: 'Press', body: 'Press enquiries through our contact form', meta: 'Media' },
             { title: 'Office', body: 'Remote-first team serving global travelers.', meta: 'Location' },
           ]}
         />

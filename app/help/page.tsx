@@ -4,7 +4,7 @@ export default function Page() {
   return (
     <InfoPage
       eyebrow={"Help center"}
-      title={"Answers from VisaFlow support"}
+      title={"Answers from InvestCore support"}
       description={
         "Find practical guidance for eligibility checks, applications, documents, payments, account access, and status tracking."
       }
@@ -19,7 +19,7 @@ export default function Page() {
         },
         {
           title: "Payments",
-          body: "VisaFlow uses secure checkout providers. Failed checkout attempts keep applications in draft until payment succeeds.",
+          body: "InvestCore uses secure checkout providers. Failed checkout attempts keep applications in draft until payment succeeds.",
         },
         {
           title: "Support",

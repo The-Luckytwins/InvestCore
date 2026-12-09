@@ -6,7 +6,7 @@ export default function Page() {
       eyebrow={"Refund policy"}
       title={"Refund Policy"}
       description={
-        "This policy explains how VisaFlow reviews refund requests for service fees, failed payments, duplicate charges, and government fees."
+        "This policy explains how InvestCore reviews refund requests for service fees, failed payments, duplicate charges, and government fees."
       }
       sections={[
         {
