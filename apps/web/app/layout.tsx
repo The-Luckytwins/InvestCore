@@ -4,19 +4,18 @@ import { Providers } from '../components/providers';
 
 export const metadata: Metadata = {
   title: {
-    default: 'VisaFlow — Your Visa. Simplified.',
-    template: '%s | VisaFlow',
+    default: 'InvestCore — Build Your Investment Knowledge',
+    template: '%s | InvestCore',
   },
   description:
-    'Apply for visas online with VisaFlow — the fastest, most trusted way to get your travel documents.',
-  keywords: ['visa', 'travel', 'e-visa', 'visa application', 'online visa'],
+    'InvestCore makes investing easier to understand with clear market insights, practical education, and tools for informed decisions.',
+  keywords: ['investing', 'investment education', 'financial literacy', 'markets', 'portfolio basics'],
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://visaflow.com',
-    siteName: 'VisaFlow',
+    siteName: 'InvestCore',
     title: 'VisaFlow — Your Visa. Simplified.',
-    description: 'Apply for visas online. Fast, secure, and hassle-free.',
+    description: 'Understand markets, explore investment concepts, and make more informed financial decisions.',
   },
   twitter: {
     card: 'summary_large_image',
