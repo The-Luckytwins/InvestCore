@@ -205,7 +205,7 @@ export function Navbar() {
                       <AlertDialogContent>
                         <AlertDialogHeader>
                           <AlertDialogTitle>Sign out?</AlertDialogTitle>
-                          <AlertDialogDescription>Confirm that you want to end your VisaFlow session.</AlertDialogDescription>
+                          <AlertDialogDescription>Confirm that you want to end your InvestCore session.</AlertDialogDescription>
                         </AlertDialogHeader>
                         <AlertDialogFooter>
                           <AlertDialogCancel>Cancel</AlertDialogCancel>
