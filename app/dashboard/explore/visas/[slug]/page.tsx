@@ -571,7 +571,7 @@ export default async function VisaDetailsPage(props: PageProps) {
                       <span className="font-semibold text-slate-900">
                         1,240 travelers
                       </span>{" "}
-                      applied for this visa through VisaFlow
+                      explored this opportunity through InvestCore
                     </p>
                   </div>
                 </div>

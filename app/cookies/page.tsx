@@ -6,7 +6,7 @@ export default function Page() {
       eyebrow={"Cookie policy"}
       title={"Cookie Policy"}
       description={
-        "VisaFlow uses cookies and similar technologies to keep sessions secure, remember preferences, and understand service performance."
+        "InvestCore uses cookies and similar technologies to keep sessions secure, remember preferences, and understand service performance."
       }
       sections={[
         {

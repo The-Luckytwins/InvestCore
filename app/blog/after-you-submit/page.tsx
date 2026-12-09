@@ -3,13 +3,13 @@ import { InfoPage } from "@/components/content/info-page";
 export default function AfterYouSubmitPost() {
   return (
     <InfoPage
-      eyebrow="VisaFlow Blog"
+      eyebrow="InvestCore Blog"
       title="What happens after you submit"
       description="After successful payment, your application moves from draft into the review workflow."
       sections={[
         {
           title: "Initial checks",
-          body: "VisaFlow checks completeness, document readability, travel dates, and payment status.",
+          body: "InvestCore helps members review investment information, understand risk, and keep track of their learning progress.",
         },
         {
           title: "Review updates",

@@ -6,7 +6,7 @@ export default function Page() {
       eyebrow={"Careers"}
       title={"Build trusted travel infrastructure"}
       description={
-        "Join VisaFlow to create clearer, faster, and safer visa experiences for travelers, families, and global teams."
+        "Join InvestCore to make investing easier to understand through clear research, practical tools, and accessible financial education."
       }
       sections={[
         {

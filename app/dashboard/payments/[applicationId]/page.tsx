@@ -96,7 +96,7 @@ export default function PaymentPage() {
       {
         provider: "wallet" as const,
         title: "Wallet",
-        description: "Pay instantly from your internal VisaFlow balance.",
+        description: "Pay instantly from your InvestCore wallet balance.",
         icon: Wallet,
         enabled: options.data?.walletEnabled ?? true,
       },

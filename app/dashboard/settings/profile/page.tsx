@@ -406,7 +406,7 @@ export default function ProfilePage() {
                     <AlertDialogHeader>
                       <AlertDialogTitle>Delete your account?</AlertDialogTitle>
                       <AlertDialogDescription>
-                        This permanently disables your VisaFlow account, anonymizes your login email, and signs you out. This action cannot be undone from the dashboard.
+                        This permanently disables your InvestCore account, anonymizes your login email, and signs you out. This action cannot be undone from the dashboard.
                       </AlertDialogDescription>
                     </AlertDialogHeader>
                     <AlertDialogFooter>

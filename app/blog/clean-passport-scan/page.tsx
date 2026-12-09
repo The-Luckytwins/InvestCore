@@ -3,7 +3,7 @@ import { InfoPage } from "@/components/content/info-page";
 export default function CleanPassportScanPost() {
   return (
     <InfoPage
-      eyebrow="VisaFlow Blog"
+      eyebrow="InvestCore Blog"
       title="How to prepare a clean passport scan"
       description="A clean passport scan reduces review delays and helps staff confirm identity details quickly."
       sections={[

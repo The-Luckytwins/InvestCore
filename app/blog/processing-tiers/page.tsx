@@ -3,7 +3,7 @@ import { InfoPage } from "@/components/content/info-page";
 export default function ProcessingTiersPost() {
   return (
     <InfoPage
-      eyebrow="VisaFlow Blog"
+      eyebrow="InvestCore Blog"
       title="Standard, expedited, or rush processing"
       description="Choose a processing tier based on your travel date, document readiness, and budget."
       sections={[
