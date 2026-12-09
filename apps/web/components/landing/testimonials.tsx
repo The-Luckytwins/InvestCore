@@ -4,57 +4,57 @@ import { Star } from 'lucide-react';
 
 const testimonials = [
   {
-    name: 'Amara Osei',
-    country: '🇬🇭 Ghana → 🇨🇦 Canada',
-    role: 'Graduate Student',
+    name: 'Start with your goals',
+    country: 'Principle 01',
+    role: 'Build a clear plan',
     rating: 5,
-    text: 'I was so nervous about my student visa application. VisaFlow made it incredibly easy. The AI document check caught an issue before I submitted. Approved in 3 days!',
-    avatar: 'AO',
+    text: 'A useful investment plan begins with what you are trying to achieve, when you need the money, and the trade-offs you can accept.',
+    avatar: '01',
     color: 'bg-emerald-500',
   },
   {
-    name: 'Kenji Yamamoto',
-    country: '🇯🇵 Japan → 🇫🇷 France',
-    role: 'Business Executive',
+    name: 'Understand the risk',
+    country: 'Principle 02',
+    role: 'Know the trade-offs',
     rating: 5,
-    text: 'I use VisaFlow for all my business travel. The rush processing option saved me when I had an urgent Paris meeting. Professional service, every time.',
-    avatar: 'KY',
+    text: 'Every investment carries uncertainty. Understanding volatility, potential losses, and your own risk tolerance matters before choosing an asset.',
+    avatar: '02',
     color: 'bg-coral',
   },
   {
-    name: 'Priya Sharma',
-    country: '🇮🇳 India → 🇦🇪 UAE',
-    role: 'Software Engineer',
+    name: 'Diversify thoughtfully',
+    country: 'Principle 03',
+    role: 'Avoid concentration',
     rating: 5,
-    text: 'Compared to the traditional process, VisaFlow is night and day. No paperwork, no embassy visits. Just fill, upload, pay, and wait for the email.',
-    avatar: 'PS',
+    text: 'Diversification can help manage concentration risk, though it cannot eliminate risk or guarantee a profit. Learn how different assets behave together.',
+    avatar: '03',
     color: 'bg-brand-soft0',
   },
   {
-    name: 'Carlos Mendez',
-    country: '🇲🇽 Mexico → 🇬🇧 UK',
-    role: 'Digital Nomad',
+    name: 'Think long term',
+    country: 'Principle 04',
+    role: 'Stay consistent',
     rating: 5,
-    text: 'As someone who travels constantly, I need reliability. VisaFlow has never let me down. The real-time tracking is fantastic — I always know exactly where my application stands.',
-    avatar: 'CM',
+    text: 'Short-term market moves can be noisy. A long-term perspective keeps attention on goals, costs, diversification, and the reasons behind a plan.',
+    avatar: '04',
     color: 'bg-coral/150',
   },
   {
-    name: 'Fatima Al-Rashid',
-    country: '🇸🇦 Saudi Arabia → 🇺🇸 USA',
-    role: 'Medical Professional',
+    name: 'Do your research',
+    country: 'Principle 05',
+    role: 'Look beyond headlines',
     rating: 5,
-    text: 'The support team helped me navigate the complex US visa requirements. They responded within minutes. My visa was approved and I made it to my conference!',
-    avatar: 'FA',
+    text: 'Research means understanding what you own, how it works, what it costs, and what could go wrong. Avoid decisions based on hype or urgency.',
+    avatar: '05',
     color: 'bg-destructive/100',
   },
   {
-    name: 'David Kimani',
-    country: '🇰🇪 Kenya → 🇩🇪 Germany',
-    role: 'Tech Entrepreneur',
+    name: 'Keep learning',
+    country: 'Principle 06',
+    role: 'Review and adapt',
     rating: 5,
-    text: 'I was skeptical at first, but VisaFlow delivered. The application took 12 minutes, documents were verified immediately, and I had my Schengen visa within 4 days.',
-    avatar: 'DK',
+    text: 'Markets and personal circumstances change. Keep learning, revisit your assumptions, and seek qualified advice when a decision needs personal context.',
+    avatar: '06',
     color: 'bg-brand-soft0',
   },
 ];
@@ -74,12 +74,12 @@ export function Testimonials() {
               <Star key={i} className="w-5 h-5 fill-coral text-coral" />
             ))}
           </div>
-          <span className="text-sm font-semibold text-brand uppercase tracking-wider">Trusted by Travelers</span>
+          <span className="text-sm font-semibold text-brand uppercase tracking-wider">Investing Principles</span>
           <h2 className="mt-2 text-4xl font-bold text-foreground">
-            Real Stories from Real Travelers
+            A More Thoughtful Way to Invest
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Join 500,000+ happy travelers who've trusted VisaFlow
+            Build your understanding around principles that matter over the long term
           </p>
         </motion.div>
 
