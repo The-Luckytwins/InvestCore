@@ -6,24 +6,24 @@ export default function Page() {
       eyebrow={"FAQ"}
       title={"Frequently Asked Questions"}
       description={
-        "Clear answers to common VisaFlow questions about eligibility, accounts, applications, payments, and status updates."
+        "Clear answers about InvestCore, investment education, market information, and the risks involved in investing."
       }
       sections={[
         {
-          title: "Can I check eligibility without signing up?",
-          body: "Yes. Eligibility checks should show initial guidance before account registration is required for saving or submitting an application.",
+          title: "Does InvestCore provide investment advice?",
+          body: "No. InvestCore provides general educational information. It does not provide personalized investment, legal, or tax advice, and it does not execute trades.",
         },
         {
-          title: "Why verify email?",
-          body: "Email verification protects applicants and ensures important requests and decisions reach the right person.",
+          title: "Is investing risk-free?",
+          body: "No. Investments can rise or fall in value, and you may lose some or all of the money you invest. Understand the risks before making decisions.",
         },
         {
-          title: "What happens if payment fails?",
-          body: "Your application remains a draft and can be retried without marking it as submitted.",
+          title: "Can I expect a particular return?",
+          body: "No. InvestCore does not promise or guarantee investment performance or returns. Past performance does not guarantee future results.",
         },
         {
-          title: "How do admins review cases?",
-          body: "Authorized admins can review submitted applications, support history, and analytics from the admin dashboard.",
+          title: "Where should I start?",
+          body: "Start with your goals, time horizon, risk tolerance, and the fundamentals of diversification and asset allocation. Consider qualified professional guidance for personal decisions.",
         },
       ]}
     />
