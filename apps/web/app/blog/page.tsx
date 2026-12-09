@@ -3,17 +3,17 @@ import { ArrowRight } from "lucide-react";
 import { PublicPageShell } from "@/components/layout/public-page-shell";
 
 const posts = [
-  { href: "/blog/clean-passport-scan", title: "How to prepare a clean passport scan", body: "A practical checklist for lighting, file size, page edges, and common upload mistakes.", meta: "Documents" },
-  { href: "/blog/processing-tiers", title: "Standard, expedited, or rush processing", body: "How to choose a speed tier without paying for urgency you do not need.", meta: "Payments" },
-  { href: "/blog/after-you-submit", title: "What happens after you submit", body: "A plain-English walkthrough of review, missing document requests, approval, and delivery.", meta: "Applications" },
+  { href: "/blog/clean-passport-scan", title: "Understanding risk before investing", body: "Learn the difference between volatility, permanent loss, and the risks that come with different assets.", meta: "Risk basics" },
+  { href: "/blog/processing-tiers", title: "Stocks, bonds, and funds explained", body: "A plain-language introduction to common investment types and how they behave.", meta: "Asset classes" },
+  { href: "/blog/after-you-submit", title: "Building a long-term investment mindset", body: "Why goals, diversification, patience, and regular reviews matter more than short-term predictions.", meta: "Long-term thinking" },
 ];
 
 export default function BlogPage() {
   return (
     <PublicPageShell
       eyebrow="Resources"
-      title="Guides for smoother travel documents."
-      description="Short, practical articles for preparing stronger applications and understanding the VisaFlow workflow."
+      title="Guides for clearer investment decisions."
+      description="Practical guides to investing fundamentals, market context, and thoughtful financial decision-making."
     >
       <div className="grid gap-4 md:grid-cols-3">
         {posts.map((post) => (
@@ -25,8 +25,8 @@ export default function BlogPage() {
           </Link>
         ))}
       </div>
-      <Link href="/dashboard/applications/new" className="mt-8 inline-flex items-center gap-2 rounded-full bg-hero px-5 py-3 text-sm font-semibold text-white shadow-card">
-        Start an application <ArrowRight className="h-4 w-4" />
+      <Link href="/blog" className="mt-8 inline-flex items-center gap-2 rounded-full bg-hero px-5 py-3 text-sm font-semibold text-white shadow-card">
+        Explore learning resources <ArrowRight className="h-4 w-4" />
       </Link>
     </PublicPageShell>
   );
