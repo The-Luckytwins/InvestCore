@@ -1,5 +1,5 @@
 {
-  "name": "visaflow",
+  "name": "investcore",
   "workspaces": [
     "apps/*",
     "packages/*"
