@@ -1,6 +1,6 @@
-# Turborepo starter
+# InvestCore
 
-This Turborepo starter is maintained by the Turborepo core team.
+InvestCore is an investment education and market-awareness platform built with a Next.js web app, shared packages, and a NestJS API.
 
 ## Using this example
 
@@ -18,9 +18,9 @@ This Turborepo includes the following packages/apps:
 
 - `docs`: a [Next.js](https://nextjs.org/) app
 - `web`: another [Next.js](https://nextjs.org/) app
-- `@visaflow/ui`: a stub React component library shared by both `web` and `docs` applications
-- `@visaflow/eslint-config`: `eslint` configurations (includes `eslint-config-next` and `eslint-config-prettier`)
-- `@visaflow/typescript-config`: `tsconfig.json`s used throughout the monorepo
+- `@investcore/ui`: a stub React component library shared by both `web` and `docs` applications
+- `@investcore/eslint-config`: `eslint` configurations (includes `eslint-config-next` and `eslint-config-prettier`)
+- `@investcore/typescript-config`: `tsconfig.json`s used throughout the monorepo
 
 Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
 
@@ -157,4 +157,4 @@ Learn more about the power of Turborepo:
 - [Filtering](https://turborepo.dev/docs/crafting-your-repository/running-tasks#using-filters)
 - [Configuration Options](https://turborepo.dev/docs/reference/configuration)
 - [CLI Usage](https://turborepo.dev/docs/reference/command-line-reference)
-# Visaflow
+# InvestCore
