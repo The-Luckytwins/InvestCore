@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://investcore.example"),
   title: { default: "InvestCore — Invest with clarity", template: "%s | InvestCore" },
   description: "A clearer way to understand markets, explore investment themes and make informed long-term decisions.",
   applicationName: "InvestCore",
