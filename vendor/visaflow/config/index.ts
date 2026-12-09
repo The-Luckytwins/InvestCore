@@ -2,18 +2,18 @@ import 'dotenv/config';
 
 // Application-wide constants
 export const APP_CONFIG = {
-  name: 'VisaFlow',
-  tagline: 'Your Visa. Simplified.',
+  name: 'InvestCore',
+  tagline: 'Invest with clarity.',
   description:
-    'Apply for visas online with VisaFlow — the fastest, most trusted way to get your travel documents.',
-  url: process.env.NEXT_PUBLIC_APP_URL ?? 'https://visaflow.com',
+    'Build your investment knowledge with clear market insights, practical education, and tools for informed decisions.',
+  url: process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000',
   api: process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:4000',
-  supportEmail: 'support@visaflow.com',
+  supportEmail: '',
   socialLinks: {
-    twitter: 'https://twitter.com/visaflow',
-    instagram: 'https://instagram.com/visaflow',
-    facebook: 'https://facebook.com/visaflow',
-    linkedin: 'https://linkedin.com/company/visaflow',
+    twitter: '',
+    instagram: '',
+    facebook: '',
+    linkedin: '',
   },
 } as const;
 

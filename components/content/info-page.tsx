@@ -50,11 +50,10 @@ export function InfoPage({
         </div>
         <div className="mt-10 rounded-3xl bg-slate-950 p-8 text-white shadow-elegant">
           <h2 className="text-2xl font-bold">
-            Need help choosing a visa path?
+            Need help making informed investment decisions?
           </h2>
           <p className="mt-2 max-w-2xl text-white/70">
-            Use VisaFlow’s eligibility tools or contact support for guidance
-            before you submit documents or pay government fees.
+            Explore InvestCore’s educational resources and market insights to understand your options, assess risk, and make more informed decisions.
           </p>
           <Button asChild variant="brand" className="mt-6">
             <Link href="/help">
