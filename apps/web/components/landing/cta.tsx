@@ -23,26 +23,26 @@ export function CTA() {
             <Globe2 className="w-8 h-8 text-white" />
           </div>
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
-            Ready to Travel the World?
+            Ready to Think Differently About Investing?
           </h2>
           <p className="text-xl text-brand-foreground/80 mb-8 max-w-2xl mx-auto">
-            Join 500,000+ travelers who get their visas with VisaFlow. Start your application today — it only takes 10 minutes.
+            Start with the fundamentals, explore market insights, and build a more thoughtful approach to financial decisions.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/register">
               <Button size="xl" className="bg-card text-brand hover:bg-brand-soft shadow-elegant w-full sm:w-auto gap-2">
-                Start Free Application
+                Explore the Guides
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>
             <Link href="/#eligibility">
               <Button size="xl" variant="outline" className="border-white/40 bg-accent/70 text-white hover:bg-card/10 w-full sm:w-auto">
-                Check Eligibility First
+                Explore the Basics
               </Button>
             </Link>
           </div>
           <p className="mt-6 text-brand-foreground/70 text-sm">
-            No credit card required to check eligibility · Cancel anytime
+            Educational content only · Investing involves risk, including possible loss of capital.
           </p>
         </motion.div>
       </div>
