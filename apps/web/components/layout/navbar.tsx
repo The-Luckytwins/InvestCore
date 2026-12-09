@@ -23,10 +23,10 @@ import { getInitials } from '@/lib/utils';
 import { useRouter } from 'next/navigation';
 
 const navLinks = [
-  { label: 'Countries', href: '/#countries' },
+  { label: 'Markets', href: '/#countries' },
   { label: 'How It Works', href: '/#how-it-works' },
   { label: 'Pricing', href: '/#pricing' },
-  { label: 'Blog', href: '/blog' },
+  { label: 'Insights', href: '/blog' },
 ];
 
 export function Navbar() {
@@ -67,7 +67,7 @@ export function Navbar() {
             <div className="grid h-9 w-9 place-items-center rounded-xl gradient-brand shadow-glow transition-transform group-hover:-translate-y-0.5">
               <Globe className="w-4 h-4 text-white" />
             </div>
-            <span className="font-display text-xl font-semibold tracking-tight text-foreground">VisaFlow</span>
+            <span className="font-display text-xl font-semibold tracking-tight text-foreground">InvestCore</span>
           </Link>
 
           {/* Desktop Nav */}
@@ -137,7 +137,7 @@ export function Navbar() {
                           <AlertDialogContent>
                             <AlertDialogHeader>
                               <AlertDialogTitle>Sign out?</AlertDialogTitle>
-                              <AlertDialogDescription>Confirm that you want to end your VisaFlow session.</AlertDialogDescription>
+                              <AlertDialogDescription>Confirm that you want to end your InvestCore session.</AlertDialogDescription>
                             </AlertDialogHeader>
                             <AlertDialogFooter>
                               <AlertDialogCancel>Cancel</AlertDialogCancel>
