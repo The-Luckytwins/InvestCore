@@ -13,18 +13,18 @@ import {
 import { Button } from '../ui/button';
 
 const stats = [
-  { label: 'Visas Processed', value: '500K+' },
-  { label: 'Countries Covered', value: '180+' },
-  { label: 'Approval Rate', value: '99.2%' },
-  { label: 'Avg. Processing', value: '3.2d' },
+  { label: 'Core Principles', value: '4' },
+  { label: 'Learning Paths', value: '12+' },
+  { label: 'Market Focus', value: 'Global' },
+  { label: 'Approach', value: 'Long-term' },
 ];
 
 const trustBadges = [
-  { icon: Shield, label: 'Bank-grade security' },
-  { icon: Clock, label: '24/7 expert support' },
-  { icon: Star, label: '4.9/5 rating' },
-  { icon: Globe2, label: '180+ countries' },
-  { icon: Languages, label: '14 languages' },
+  { icon: Shield, label: 'Risk-aware education' },
+  { icon: Clock, label: 'Learn at your pace' },
+  { icon: Star, label: 'Clarity over hype' },
+  { icon: Globe2, label: 'Global markets' },
+  { icon: Languages, label: 'Plain-language guides' },
 ];
 
 export function Hero() {
@@ -46,22 +46,22 @@ export function Hero() {
             className="mx-auto mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-border bg-card/75 px-4 py-1.5 text-sm font-medium text-muted-foreground shadow-card backdrop-blur lg:mx-0"
           >
             <Sparkles className="h-3.5 w-3.5 text-coral" />
-            New: AI-assisted application in minutes
+            A more thoughtful approach to investing
           </motion.div>
 
           <h1 className="text-5xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl">
-            Travel anywhere. <br />
-            <span className="gradient-text bg-hero bg-clip-text text-transparent">We handle the visa.</span>
+            Invest with clarity. <br />
+            <span className="gradient-text bg-hero bg-clip-text text-transparent">Build knowledge that lasts.</span>
           </h1>
 
           <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground lg:mx-0">
-            Check requirements, prepare documents, submit your application, and track every update in one trusted place.
+            Explore investment fundamentals, understand different asset classes, and follow market developments with clear, practical guidance.
           </p>
 
           <div className="mb-10 mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
             <Link href="/register">
               <Button size="xl" variant="brand" className="w-full gap-2 sm:w-auto">
-                Start Your Application
+                Explore Investing
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>
@@ -91,25 +91,25 @@ export function Hero() {
           <div className="relative overflow-hidden rounded-3xl shadow-elegant ring-1 ring-border/70">
             <img
               src="/images/hero-skyline.jpg"
-              alt="Sunrise coastline seen from an airplane window"
+              alt="City skyline representing the global financial markets"
               className="h-105 w-full object-cover sm:h-130"
             />
             <div className="absolute inset-x-4 bottom-4 rounded-2xl bg-card/85 p-4 shadow-card backdrop-blur">
               <div className="flex items-center justify-between gap-4">
                 <div>
-                  <p className="text-xs uppercase tracking-wider text-muted-foreground">Avg. approval</p>
-                  <p className="text-2xl font-bold text-foreground">3.2 days</p>
+                  <p className="text-xs uppercase tracking-wider text-muted-foreground">Market perspective</p>
+                  <p className="text-2xl font-bold text-foreground">Long-term thinking</p>
                 </div>
                 <div className="text-right">
-                  <p className="text-xs uppercase tracking-wider text-muted-foreground">Approval rate</p>
-                  <p className="text-2xl font-bold text-emerald-600">99.2%</p>
+                  <p className="text-xs uppercase tracking-wider text-muted-foreground">Risk awareness</p>
+                  <p className="text-2xl font-bold text-emerald-600">Always essential</p>
                 </div>
               </div>
             </div>
           </div>
           <div className="absolute -right-4 -top-4 hidden rounded-2xl bg-card p-4 shadow-card ring-1 ring-border/70 lg:block">
-            <p className="text-xs text-muted-foreground">Last approval</p>
-            <p className="font-medium">France to Japan - 2 min ago</p>
+            <p className="text-xs text-muted-foreground">InvestCore principle</p>
+            <p className="font-medium">Understand before you invest</p>
           </div>
         </motion.div>
       </div>
