@@ -37,8 +37,8 @@ type PaymentSettings = {
 const defaultPaymentSettings: PaymentSettings = {
   walletEnabled: true,
   paypalEnabled: false,
-  paypalEmail: "payments@visaflow.com",
-  paypalNarration: "VisaFlow visa application fee",
+  paypalEmail: "",
+  paypalNarration: "InvestCore service fee",
   walletNetwork: "ethereum-sepolia",
   walletAddresses: [
     {
@@ -110,8 +110,8 @@ export default function AdminSettingsPage() {
     autoAssignApplications: false,
   });
   const [general, setGeneral] = useState({
-    siteName: "VisaFlow",
-    supportEmail: "support@visaflow.com",
+    siteName: "InvestCore",
+    supportEmail: "",
     defaultTimezone: "UTC",
     defaultLanguage: "en",
   });
@@ -187,7 +187,7 @@ export default function AdminSettingsPage() {
               label: "Site Name",
               key: "siteName",
               type: "text",
-              placeholder: "VisaFlow",
+              placeholder: "InvestCore",
             },
             {
               label: "Support Email",

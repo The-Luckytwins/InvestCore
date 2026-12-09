@@ -46,7 +46,7 @@ export default function SupportPage() {
       <div className="space-y-6">
         <div>
           <h1 className="text-2xl font-bold text-foreground">Support</h1>
-          <p className="text-muted-foreground mt-1">Create and track requests with the VisaFlow team.</p>
+          <p className="text-muted-foreground mt-1">Create and track requests with the InvestCore team.</p>
         </div>
         <Card>
           <CardHeader className="pb-3">

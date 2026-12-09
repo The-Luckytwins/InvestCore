@@ -148,7 +148,7 @@ export default function NewApplicationPage() {
               Verify your email to apply
             </h1>
             <p className="mt-2 text-muted-foreground">
-              VisaFlow protects applicant records by requiring email
+              InvestCore protects account records by requiring email
               verification before a visa application can be started.
             </p>
             <Button asChild variant="brand" className="mt-6">

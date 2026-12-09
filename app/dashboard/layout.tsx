@@ -98,7 +98,7 @@ function Sidebar({ open, onClose }: { open: boolean; onClose: () => void }) {
             <div className="w-8 h-8 rounded-lg gradient-brand flex items-center justify-center">
               <Globe className="w-4 h-4 text-white" />
             </div>
-            <span className="font-bold text-gray-900 text-lg">VisaFlow</span>
+            <span className="font-bold text-gray-900 text-lg">InvestCore</span>
           </Link>
           <button
             onClick={onClose}
@@ -172,7 +172,7 @@ function Sidebar({ open, onClose }: { open: boolean; onClose: () => void }) {
             </AlertDialogTrigger>
             <AlertDialogContent>
               <AlertDialogHeader>
-                <AlertDialogTitle>Sign out of VisaFlow?</AlertDialogTitle>
+                <AlertDialogTitle>Sign out of InvestCore?</AlertDialogTitle>
                 <AlertDialogDescription>Unsaved application edits on this device will be cleared when you sign out.</AlertDialogDescription>
               </AlertDialogHeader>
               <AlertDialogFooter>

@@ -114,7 +114,7 @@ export default function MessagesPage() {
                     <div className="min-w-0 flex-1">
                       <div className="flex justify-between items-baseline mb-1">
                         <span className={`text-sm truncate pr-2 ${m.status === 'UNREAD' ? 'font-bold text-slate-900' : 'font-medium text-slate-700'}`}>
-                          Visaflow Team
+                          InvestCore Team
                         </span>
                         <span className="text-xs text-slate-500 shrink-0">
                           {dayjs(m.createdAt).fromNow(true)}
@@ -149,8 +149,8 @@ export default function MessagesPage() {
                   <div>
                     <h2 className="text-xl font-bold text-slate-900">{activeMessage.subject || activeMessage.title || "Notification"}</h2>
                     <div className="flex items-center gap-2 mt-2">
-                      <span className="text-sm font-medium text-slate-900">Visaflow Team</span>
-                      <span className="text-sm text-slate-500">&lt;no-reply@visaflow.com&gt;</span>
+                      <span className="text-sm font-medium text-slate-900">InvestCore Team</span>
+                      <span className="text-sm text-slate-500">&lt;InvestCore Support&gt;</span>
                     </div>
                     <p className="text-xs text-slate-400 mt-1">{dayjs(activeMessage.createdAt).format('MMMM D, YYYY h:mm A')}</p>
                   </div>
@@ -170,8 +170,8 @@ export default function MessagesPage() {
                     </div>
                   )}
 
-                  <p className="mt-6">Thank you for choosing Visaflow.</p>
-                  <p className="mt-4">Best regards,<br/>Visaflow Team</p>
+                  <p className="mt-6">Thank you for choosing InvestCore.</p>
+                  <p className="mt-4">Best regards,<br/>InvestCore Team</p>
                 </div>
               </div>
               
@@ -195,15 +195,15 @@ export default function MessagesPage() {
             <div className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-gradient-to-br from-blue-500 to-blue-600 text-xl font-bold text-white shadow-md">
               VF
             </div>
-            <p className="mt-4 font-semibold text-slate-900">Visaflow Team</p>
-            <p className="text-xs text-slate-500 mb-6">no-reply@visaflow.com</p>
+            <p className="mt-4 font-semibold text-slate-900">InvestCore Team</p>
+            <p className="text-xs text-slate-500 mb-6">InvestCore Support</p>
             <Button variant="outline" className="w-full">View Profile</Button>
           </Card>
           
           <Card className="p-5 border-slate-200">
             <h3 className="text-sm font-semibold text-slate-900">About this sender</h3>
             <p className="mt-2 text-xs leading-5 text-slate-500">
-              Official messages from Visaflow regarding your applications, payments, documents and appointments.
+              Official messages from InvestCore regarding your applications, payments, documents and appointments.
             </p>
           </Card>
           

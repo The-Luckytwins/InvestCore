@@ -518,7 +518,7 @@ export default function PaymentsPage() {
             </h3>
             <p className="mt-1 text-sm leading-relaxed text-blue-800/70">
               Your payments are protected with bank-level security and AES-256
-              encryption. VisaFlow does not store your credit card information.
+              encryption. InvestCore does not store your credit card information.
             </p>
           </div>
         </CardContent>
