@@ -4,7 +4,7 @@ import { Globe, ShieldCheck } from 'lucide-react';
 const footerLinks = {
   Product: [
     { label: 'How It Works', href: '/#how-it-works' },
-    { label: 'Countries', href: '/#countries' },
+    { label: 'Markets', href: '/#countries' },
     { label: 'Pricing', href: '/#pricing' },
     { label: 'API', href: '/api-docs' },
   ],
@@ -18,7 +18,7 @@ const footerLinks = {
     { label: 'Help Center', href: '/help' },
     { label: 'Contact Us', href: '/contact' },
     { label: 'Status', href: '/status' },
-    { label: 'Track Application', href: '/track' },
+    { label: 'Investor Resources', href: '/help' },
   ],
   Legal: [
     { label: 'Privacy Policy', href: '/privacy' },
@@ -42,17 +42,17 @@ export function Footer() {
               <div className="grid h-10 w-10 place-items-center rounded-2xl border border-white/15 gradient-brand">
                 <Globe className="h-4 w-4 text-white" />
               </div>
-              <span className="font-display text-2xl font-semibold tracking-tight text-white">VisaFlow</span>
+              <span className="font-display text-2xl font-semibold tracking-tight text-white">InvestCore</span>
             </Link>
             <p className="mb-6 max-w-xs text-sm leading-relaxed">
-              The fastest, most trusted way to apply for visas online. Serving travelers in 180+ countries.
+              A clearer way to explore investing. Learn the fundamentals, understand risk, and follow the markets with confidence.
             </p>
             <div className="flex items-center gap-3">
               {[
-                { href: 'https://twitter.com/visaflow', label: 'Twitter' },
-                { href: 'https://instagram.com/visaflow', label: 'Instagram' },
-                { href: 'https://linkedin.com/company/visaflow', label: 'LinkedIn' },
-                { href: 'https://facebook.com/visaflow', label: 'Facebook' },
+                { href: 'https://twitter.com/investcore', label: 'Twitter' },
+                { href: 'https://instagram.com/investcore', label: 'Instagram' },
+                { href: 'https://linkedin.com/company/investcore', label: 'LinkedIn' },
+                { href: 'https://facebook.com/investcore', label: 'Facebook' },
               ].map(({ href, label }) => (
                 <a
                   key={label}
@@ -86,11 +86,11 @@ export function Footer() {
 
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
           <p className="text-xs text-neutral-500">
-            &copy; {new Date().getFullYear()} VisaFlow, Inc. All rights reserved.
+            &copy; {new Date().getFullYear()} InvestCore All rights reserved.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-card/5 px-3 py-1 text-xs text-neutral-300">
-              <ShieldCheck className="h-3.5 w-3.5 text-coral" /> 256-bit SSL Encryption
+              <ShieldCheck className="h-3.5 w-3.5 text-coral" /> Secure Platform
             </span>
             <span className="rounded-full border border-white/10 bg-card/5 px-3 py-1 text-xs text-neutral-300">
               GDPR Compliant
