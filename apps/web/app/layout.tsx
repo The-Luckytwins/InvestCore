@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     siteName: 'InvestCore',
-    title: 'VisaFlow — Your Visa. Simplified.',
+    title: 'InvestCore — Build Your Investment Knowledge',
     description: 'Understand markets, explore investment concepts, and make more informed financial decisions.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'VisaFlow — Your Visa. Simplified.',
-    description: 'Apply for visas online. Fast, secure, and hassle-free.',
+    description: 'Understand markets, explore investment concepts, and make more informed financial decisions.',
   },
   robots: { index: true, follow: true },
 };
