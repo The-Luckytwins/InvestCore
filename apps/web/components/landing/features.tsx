@@ -8,56 +8,56 @@ import {
 const features = [
   {
     icon: Zap,
-    title: 'Lightning Fast',
-    description: 'Most applications processed within 24 hours. Expedited and rush options available.',
+    title: 'Start with the Basics',
+    description: 'Understand essential investing concepts, from returns and diversification to compounding and time horizon.',
     color: 'text-warning bg-warning/10',
   },
   {
     icon: Shield,
-    title: 'Bank-Level Security',
-    description: '256-bit SSL encryption. SOC 2 Type II certified. Your data is safe with us.',
+    title: 'Risk Comes First',
+    description: 'Learn how volatility, uncertainty, and potential losses fit into every investment decision.',
     color: 'text-coral bg-brand-soft',
   },
   {
     icon: Bell,
-    title: 'Real-Time Tracking',
-    description: 'Track every stage of your application. Email, SMS, and in-app notifications.',
+    title: 'Market Awareness',
+    description: 'Follow market themes and economic developments without confusing noise or exaggerated predictions.',
     color: 'text-brand bg-brand-soft',
   },
   {
     icon: FileCheck,
-    title: 'AI Document Check',
-    description: 'Our AI reviews your documents before submission, catching errors instantly.',
+    title: 'Research with Context',
+    description: 'Use clear frameworks to compare ideas, understand fundamentals, and ask better research questions.',
     color: 'text-success bg-success/10',
   },
   {
     icon: CreditCard,
-    title: 'Flexible Payments',
-    description: 'Pay with Visa, Mastercard, PayPal, or 30+ local payment methods.',
+    title: 'Understand Asset Classes',
+    description: 'Explore the characteristics of shares, bonds, funds, cash, and other common investment categories.',
     color: 'text-brand bg-brand-soft',
   },
   {
     icon: HeadphonesIcon,
-    title: '24/7 Expert Support',
-    description: 'Our visa specialists are available around the clock to help you.',
+    title: 'Practical Guidance',
+    description: 'Build a repeatable learning process with approachable explanations and useful checklists.',
     color: 'text-destructive bg-destructive/10',
   },
   {
     icon: Globe,
-    title: '180+ Countries',
-    description: 'We cover tourist, business, student, and medical visas for 180+ countries.',
+    title: 'Global Perspective',
+    description: 'Learn how different regions, industries, and economies connect to global markets.',
     color: 'text-brand bg-brand-soft',
   },
   {
     icon: BarChart3,
-    title: 'Success Analytics',
-    description: 'See approval rates, processing times, and tips for your specific route.',
+    title: 'Think Beyond Headlines',
+    description: 'Put market moves into context and distinguish short-term noise from long-term themes.',
     color: 'text-coral bg-coral/15',
   },
   {
     icon: RefreshCw,
-    title: 'Auto-Renewal Alerts',
-    description: 'Get reminders before your visa expires. Never overstay accidentally.',
+    title: 'Build Better Habits',
+    description: 'Learn about consistency, diversification, patience, and reviewing your goals over time.',
     color: 'text-success bg-success/10',
   },
 ];
@@ -72,12 +72,12 @@ export function Features() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="text-sm font-semibold text-brand uppercase tracking-wider">Everything You Need</span>
+          <span className="text-sm font-semibold text-brand uppercase tracking-wider">The InvestCore Approach</span>
           <h2 className="mt-2 text-4xl font-bold text-foreground">
-            Built for Modern Travelers
+            Built for More Informed Investors
           </h2>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-            We've thought of everything so you don't have to. From AI document scanning to real-time embassy updates.
+            Clear explanations and practical frameworks to help you understand investing, evaluate risk, and make decisions with care.
           </p>
         </motion.div>
 
