@@ -3,33 +3,33 @@ import { Card, CardContent } from "@/components/ui/card";
 
 const tiers = [
   {
-    name: "Standard",
-    price: "From $79",
-    speed: "5–10 business days",
+    name: "Foundations",
+    price: "Free",
+    speed: "Learn at your pace",
     features: [
-      "Lowest service cost",
-      "Secure document review",
-      "Dashboard tracking",
+      "Essential investing concepts",
+      "Beginner-friendly explainers",
+      "Risk and diversification basics",
     ],
   },
   {
-    name: "Expedited",
-    price: "From $119",
-    speed: "2–3 business days",
+    name: "Market Insight",
+    price: "Explore",
+    speed: "Regular reading",
     features: [
-      "Priority review queue",
-      "Faster support routing",
-      "Status notifications",
+      "Market and economic context",
+      "Asset-class explainers",
+      "Research checklists",
     ],
   },
   {
-    name: "Rush",
-    price: "From $199",
-    speed: "24–48 hours",
+    name: "Investor Toolkit",
+    price: "Coming soon",
+    speed: "Build your own routine",
     features: [
-      "Urgent handling",
-      "Best for close travel dates",
-      "Dedicated review checks",
+      "Goal-setting frameworks",
+      "Portfolio review concepts",
+      "Long-term planning resources",
     ],
   },
 ];
@@ -43,11 +43,10 @@ export function Pricing() {
             Pricing
           </p>
           <h2 className="mt-3 text-4xl font-bold text-foreground">
-            Transparent processing options
+            Resources for every stage
           </h2>
           <p className="mt-4 text-muted-foreground">
-            Final totals depend on destination, visa type, government fees, and
-            selected processing tier.
+            Explore educational resources designed to help you build knowledge over time. InvestCore does not execute trades or provide personalized investment recommendations.
           </p>
         </div>
         <div className="grid gap-5 md:grid-cols-3">
