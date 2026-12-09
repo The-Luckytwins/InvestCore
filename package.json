@@ -1,34 +1,27 @@
 {
-  "name": "visaflow",
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
+  "name": "investcore",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev --ui=tui",
-    "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "check-types": "turbo run check-types",
-    "test": "turbo run test",
-    "db:generate": "turbo run db:generate",
-    "db:push": "turbo run db:push",
-    "db:migrate": "turbo run db:migrate",
-    "db:seed": "turbo run db:seed",
-    "db:studio": "turbo run db:studio",
-    "clean": "turbo run clean && rm -rf node_modules"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": { "node": ">=20.9.0" },
+  "dependencies": {
+    "lucide-react": "^1.16.0",
+    "next": "16.2.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
   },
   "devDependencies": {
-    "@types/node": "25.9.1",
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
     "eslint": "^9.39.1",
-    "prettier": "^3.8.3",
-    "turbo": "^2.9.14",
-    "typescript": "6.0.3"
-  },
-  "packageManager": "pnpm@12.3.4",
-  "engines": {
-    "node": ">=18",
-    "pnpm": ">=9"
+    "eslint-config-next": "16.2.6",
+    "typescript": "^6.0.3"
   }
 }
